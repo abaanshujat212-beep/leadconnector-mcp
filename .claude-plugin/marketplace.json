@@ -1,0 +1,11 @@
+{
+  "name": "leadconnector-marketplace",
+  "owner": { "name": "Your Name" },
+  "plugins": [
+    {
+      "name": "leadconnector",
+      "source": "./plugins/leadconnector",
+      "description": "LeadConnector / GoHighLevel MCP integration"
+    }
+  ]
+}
